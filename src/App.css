@@ -1,0 +1,25 @@
+.container{
+    max-width: 80%;
+    margin: 0 auto;
+}
+.text-blue{
+    color: #ff6b9d;
+}
+.bg-blue{
+    background-color: #ff6b9d;
+}
+.text-blue-dark{
+    color: #e91e63;
+}
+.bg-blue-dark{
+    background-color: #e91e63;
+}
+
+button{
+    cursor: pointer;
+}
+@media (max-width: 600px) {
+    .container{
+        max-width: 95%;
+    }
+}
